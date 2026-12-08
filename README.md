@@ -28,6 +28,7 @@
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/vasu549/leetcode_problems/tree/master/3726-remove-zeros-in-decimal-representation) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -44,4 +45,8 @@
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/vasu549/leetcode_problems/tree/master/0191-number-of-1-bits) |
+## Math
+|  |
+| ------- |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/vasu549/leetcode_problems/tree/master/3726-remove-zeros-in-decimal-representation) |
 <!---LeetCode Topics End-->
