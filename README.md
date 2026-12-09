@@ -32,6 +32,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/vasu549/leetcode_problems/tree/master/0070-climbing-stairs) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vasu549/leetcode_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
 |  |
@@ -48,5 +49,10 @@
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/vasu549/leetcode_problems/tree/master/0070-climbing-stairs) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/vasu549/leetcode_problems/tree/master/3726-remove-zeros-in-decimal-representation) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/vasu549/leetcode_problems/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
