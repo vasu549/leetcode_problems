@@ -16,6 +16,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vasu549/leetcode_problems/tree/master/0001-two-sum) |
+| [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vasu549/leetcode_problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Hash Table
@@ -52,6 +53,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/vasu549/leetcode_problems/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/vasu549/leetcode_problems/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/vasu549/leetcode_problems/tree/master/0509-fibonacci-number) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/vasu549/leetcode_problems/tree/master/3726-remove-zeros-in-decimal-representation) |
@@ -65,4 +67,8 @@
 | ------- |
 | [0231-power-of-two](https://github.com/vasu549/leetcode_problems/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/vasu549/leetcode_problems/tree/master/0509-fibonacci-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
