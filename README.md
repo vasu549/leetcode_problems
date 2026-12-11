@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/vasu549/leetcode_problems/tree/master/0058-length-of-last-word) |
 | [0771-jewels-and-stones](https://github.com/vasu549/leetcode_problems/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/vasu549/leetcode_problems/tree/master/1108-defanging-an-ip-address) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
