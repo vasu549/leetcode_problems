@@ -22,6 +22,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/vasu549/leetcode_problems/tree/master/1207-unique-number-of-occurrences) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vasu549/leetcode_problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vasu549/leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -44,6 +45,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vasu549/leetcode_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vasu549/leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -61,6 +63,7 @@
 | [0231-power-of-two](https://github.com/vasu549/leetcode_problems/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/vasu549/leetcode_problems/tree/master/0509-fibonacci-number) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/vasu549/leetcode_problems/tree/master/3726-remove-zeros-in-decimal-representation) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vasu549/leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Memoization
 |  |
 | ------- |
@@ -76,4 +79,8 @@
 | ------- |
 | [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0283-move-zeroes) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vasu549/leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
