@@ -21,6 +21,7 @@
 | [0001-two-sum](https://github.com/vasu549/leetcode_problems/tree/master/0001-two-sum) |
 | [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0283-move-zeroes) |
+| [0860-lemonade-change](https://github.com/vasu549/leetcode_problems/tree/master/0860-lemonade-change) |
 | [1207-unique-number-of-occurrences](https://github.com/vasu549/leetcode_problems/tree/master/1207-unique-number-of-occurrences) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vasu549/leetcode_problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -50,6 +51,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0860-lemonade-change](https://github.com/vasu549/leetcode_problems/tree/master/0860-lemonade-change) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vasu549/leetcode_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vasu549/leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
