@@ -28,6 +28,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vasu549/leetcode_problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vasu549/leetcode_problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2418-sort-the-people](https://github.com/vasu549/leetcode_problems/tree/master/2418-sort-the-people) |
+| [3046-split-the-array](https://github.com/vasu549/leetcode_problems/tree/master/3046-split-the-array) |
 | [3731-find-missing-elements](https://github.com/vasu549/leetcode_problems/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vasu549/leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -38,6 +39,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/vasu549/leetcode_problems/tree/master/1207-unique-number-of-occurrences) |
 | [2103-rings-and-rods](https://github.com/vasu549/leetcode_problems/tree/master/2103-rings-and-rods) |
 | [2418-sort-the-people](https://github.com/vasu549/leetcode_problems/tree/master/2418-sort-the-people) |
+| [3046-split-the-array](https://github.com/vasu549/leetcode_problems/tree/master/3046-split-the-array) |
 | [3731-find-missing-elements](https://github.com/vasu549/leetcode_problems/tree/master/3731-find-missing-elements) |
 ## Simulation
 |  |
@@ -98,4 +100,8 @@
 | [2418-sort-the-people](https://github.com/vasu549/leetcode_problems/tree/master/2418-sort-the-people) |
 | [3731-find-missing-elements](https://github.com/vasu549/leetcode_problems/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vasu549/leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Counting
+|  |
+| ------- |
+| [3046-split-the-array](https://github.com/vasu549/leetcode_problems/tree/master/3046-split-the-array) |
 <!---LeetCode Topics End-->
