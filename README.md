@@ -92,12 +92,14 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/vasu549/leetcode_problems/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/vasu549/leetcode_problems/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/vasu549/leetcode_problems/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/vasu549/leetcode_problems/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/vasu549/leetcode_problems/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/vasu549/leetcode_problems/tree/master/0344-reverse-string) |
 | [1768-merge-strings-alternately](https://github.com/vasu549/leetcode_problems/tree/master/1768-merge-strings-alternately) |
@@ -121,4 +123,12 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/0215-kth-largest-element-in-an-array) |
+## Linked List
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/vasu549/leetcode_problems/tree/master/0234-palindrome-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/vasu549/leetcode_problems/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
