@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/vasu549/leetcode_problems/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/vasu549/leetcode_problems/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/vasu549/leetcode_problems/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/vasu549/leetcode_problems/tree/master/0344-reverse-string) |
@@ -39,6 +40,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vasu549/leetcode_problems/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/vasu549/leetcode_problems/tree/master/0013-roman-to-integer) |
 | [0383-ransom-note](https://github.com/vasu549/leetcode_problems/tree/master/0383-ransom-note) |
 | [0771-jewels-and-stones](https://github.com/vasu549/leetcode_problems/tree/master/0771-jewels-and-stones) |
 | [1207-unique-number-of-occurrences](https://github.com/vasu549/leetcode_problems/tree/master/1207-unique-number-of-occurrences) |
@@ -79,6 +81,7 @@
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/vasu549/leetcode_problems/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/vasu549/leetcode_problems/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/vasu549/leetcode_problems/tree/master/0231-power-of-two) |
