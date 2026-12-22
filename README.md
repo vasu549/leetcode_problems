@@ -24,6 +24,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vasu549/leetcode_problems/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0073-set-matrix-zeroes) |
 | [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
@@ -43,6 +44,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/vasu549/leetcode_problems/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/vasu549/leetcode_problems/tree/master/0013-roman-to-integer) |
+| [0073-set-matrix-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0073-set-matrix-zeroes) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/vasu549/leetcode_problems/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/vasu549/leetcode_problems/tree/master/0389-find-the-difference) |
@@ -152,4 +154,8 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
