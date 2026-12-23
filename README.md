@@ -30,6 +30,7 @@
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/vasu549/leetcode_problems/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/vasu549/leetcode_problems/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/vasu549/leetcode_problems/tree/master/0860-lemonade-change) |
 | [1207-unique-number-of-occurrences](https://github.com/vasu549/leetcode_problems/tree/master/1207-unique-number-of-occurrences) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -154,6 +155,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/vasu549/leetcode_problems/tree/master/0704-binary-search) |
 ## Matrix
 |  |
 | ------- |
