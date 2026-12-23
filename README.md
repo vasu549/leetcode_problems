@@ -25,6 +25,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/vasu549/leetcode_problems/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0073-set-matrix-zeroes) |
+| [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
@@ -46,6 +47,7 @@
 | [0001-two-sum](https://github.com/vasu549/leetcode_problems/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/vasu549/leetcode_problems/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0073-set-matrix-zeroes) |
+| [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/vasu549/leetcode_problems/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/vasu549/leetcode_problems/tree/master/0389-find-the-difference) |
@@ -76,6 +78,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/vasu549/leetcode_problems/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/vasu549/leetcode_problems/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/0215-kth-largest-element-in-an-array) |
@@ -123,6 +126,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/vasu549/leetcode_problems/tree/master/0389-find-the-difference) |
@@ -132,6 +136,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/vasu549/leetcode_problems/tree/master/0383-ransom-note) |
 | [3046-split-the-array](https://github.com/vasu549/leetcode_problems/tree/master/3046-split-the-array) |
 ## Heap (Priority Queue)
@@ -160,4 +165,8 @@
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0073-set-matrix-zeroes) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
