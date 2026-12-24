@@ -35,6 +35,7 @@
 | [0704-binary-search](https://github.com/vasu549/leetcode_problems/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/vasu549/leetcode_problems/tree/master/0860-lemonade-change) |
 | [1207-unique-number-of-occurrences](https://github.com/vasu549/leetcode_problems/tree/master/1207-unique-number-of-occurrences) |
+| [1470-shuffle-the-array](https://github.com/vasu549/leetcode_problems/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/vasu549/leetcode_problems/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vasu549/leetcode_problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
