@@ -104,6 +104,7 @@
 | [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/vasu549/leetcode_problems/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/vasu549/leetcode_problems/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/vasu549/leetcode_problems/tree/master/0509-fibonacci-number) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/vasu549/leetcode_problems/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vasu549/leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -177,4 +178,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vasu549/leetcode_problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
