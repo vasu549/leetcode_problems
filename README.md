@@ -25,6 +25,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/vasu549/leetcode_problems/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/vasu549/leetcode_problems/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/vasu549/leetcode_problems/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
@@ -98,6 +99,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/vasu549/leetcode_problems/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/vasu549/leetcode_problems/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/vasu549/leetcode_problems/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/vasu549/leetcode_problems/tree/master/0231-power-of-two) |
@@ -169,6 +171,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/vasu549/leetcode_problems/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0073-set-matrix-zeroes) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
