@@ -5,9 +5,16 @@
 #         self.next = next
 class Solution:
     def getDecimalValue(self, head: ListNode | None) -> int:
-        s=''
-        temp = head
-        while temp is not None:
-            s=s+str(temp.val)
-            temp =temp.next
-        return int(s,2)
+        data = []
+        current = head
+
+        while current:
+            data.append(current.val)
+            current = current.next
+        i=0
+        result = 0
+        for d in data[::-1]:
+            result = result + ((2**i)*d)
+            i=i+1 
+
+        return result
