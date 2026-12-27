@@ -109,6 +109,7 @@
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/vasu549/leetcode_problems/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/vasu549/leetcode_problems/tree/master/0509-fibonacci-number) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/vasu549/leetcode_problems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/vasu549/leetcode_problems/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vasu549/leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Memoization
@@ -176,6 +177,7 @@
 | [0237-delete-node-in-a-linked-list](https://github.com/vasu549/leetcode_problems/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/vasu549/leetcode_problems/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/vasu549/leetcode_problems/tree/master/0876-middle-of-the-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/vasu549/leetcode_problems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Stack
 |  |
 | ------- |
