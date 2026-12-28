@@ -32,6 +32,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/vasu549/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/vasu549/leetcode_problems/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/vasu549/leetcode_problems/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/vasu549/leetcode_problems/tree/master/0860-lemonade-change) |
@@ -55,6 +56,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/vasu549/leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/vasu549/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/vasu549/leetcode_problems/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/vasu549/leetcode_problems/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/vasu549/leetcode_problems/tree/master/0771-jewels-and-stones) |
@@ -136,6 +138,7 @@
 | [0234-palindrome-linked-list](https://github.com/vasu549/leetcode_problems/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/vasu549/leetcode_problems/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/vasu549/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/vasu549/leetcode_problems/tree/master/0876-middle-of-the-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/vasu549/leetcode_problems/tree/master/1768-merge-strings-alternately) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vasu549/leetcode_problems/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -146,6 +149,7 @@
 | [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/vasu549/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/vasu549/leetcode_problems/tree/master/0389-find-the-difference) |
 | [2418-sort-the-people](https://github.com/vasu549/leetcode_problems/tree/master/2418-sort-the-people) |
 | [3731-find-missing-elements](https://github.com/vasu549/leetcode_problems/tree/master/3731-find-missing-elements) |
@@ -187,6 +191,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/vasu549/leetcode_problems/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/vasu549/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/vasu549/leetcode_problems/tree/master/0704-binary-search) |
 ## Matrix
 |  |
