@@ -196,6 +196,7 @@
 | [0035-search-insert-position](https://github.com/vasu549/leetcode_problems/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/vasu549/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
+| [0374-guess-number-higher-or-lower](https://github.com/vasu549/leetcode_problems/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/vasu549/leetcode_problems/tree/master/0704-binary-search) |
 ## Matrix
 |  |
@@ -219,4 +220,8 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/vasu549/leetcode_problems/tree/master/0148-sort-list) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/vasu549/leetcode_problems/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
