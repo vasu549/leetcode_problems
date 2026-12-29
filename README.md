@@ -27,6 +27,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vasu549/leetcode_problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/vasu549/leetcode_problems/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/vasu549/leetcode_problems/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/vasu549/leetcode_problems/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
@@ -77,6 +78,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/vasu549/leetcode_problems/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/vasu549/leetcode_problems/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/vasu549/leetcode_problems/tree/master/0509-fibonacci-number) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vasu549/leetcode_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -89,6 +91,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/vasu549/leetcode_problems/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/vasu549/leetcode_problems/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/vasu549/leetcode_problems/tree/master/0190-reverse-bits) |
