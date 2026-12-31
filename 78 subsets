@@ -1,0 +1,9 @@
+using the cobinations from the itertools 
+
+nums=[1,2,3]
+from itertools import combinations
+res=[]
+for i in range(len(nums)+1):
+    res =res+[list(x) for x in (combinations(nums,i)) ]   
+
+print(res)
