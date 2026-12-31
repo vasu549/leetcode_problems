@@ -15,6 +15,7 @@
 | [1108-defanging-an-ip-address](https://github.com/vasu549/leetcode_problems/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/vasu549/leetcode_problems/tree/master/1768-merge-strings-alternately) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vasu549/leetcode_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2103-rings-and-rods](https://github.com/vasu549/leetcode_problems/tree/master/2103-rings-and-rods) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vasu549/leetcode_problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -46,6 +47,7 @@
 | [1470-shuffle-the-array](https://github.com/vasu549/leetcode_problems/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/vasu549/leetcode_problems/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vasu549/leetcode_problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vasu549/leetcode_problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2418-sort-the-people](https://github.com/vasu549/leetcode_problems/tree/master/2418-sort-the-people) |
@@ -69,6 +71,7 @@
 | [0645-set-mismatch](https://github.com/vasu549/leetcode_problems/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/vasu549/leetcode_problems/tree/master/0771-jewels-and-stones) |
 | [1207-unique-number-of-occurrences](https://github.com/vasu549/leetcode_problems/tree/master/1207-unique-number-of-occurrences) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2103-rings-and-rods](https://github.com/vasu549/leetcode_problems/tree/master/2103-rings-and-rods) |
 | [2418-sort-the-people](https://github.com/vasu549/leetcode_problems/tree/master/2418-sort-the-people) |
 | [3046-split-the-array](https://github.com/vasu549/leetcode_problems/tree/master/3046-split-the-array) |
@@ -174,6 +177,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/vasu549/leetcode_problems/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3046-split-the-array](https://github.com/vasu549/leetcode_problems/tree/master/3046-split-the-array) |
 ## Heap (Priority Queue)
 |  |
