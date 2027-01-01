@@ -12,6 +12,7 @@
 | [0344-reverse-string](https://github.com/vasu549/leetcode_problems/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/vasu549/leetcode_problems/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/vasu549/leetcode_problems/tree/master/0389-find-the-difference) |
+| [0412-fizz-buzz](https://github.com/vasu549/leetcode_problems/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/vasu549/leetcode_problems/tree/master/0771-jewels-and-stones) |
 | [0844-backspace-string-compare](https://github.com/vasu549/leetcode_problems/tree/master/0844-backspace-string-compare) |
 | [1108-defanging-an-ip-address](https://github.com/vasu549/leetcode_problems/tree/master/1108-defanging-an-ip-address) |
@@ -81,6 +82,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/vasu549/leetcode_problems/tree/master/0412-fizz-buzz) |
 | [0844-backspace-string-compare](https://github.com/vasu549/leetcode_problems/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/vasu549/leetcode_problems/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -127,6 +129,7 @@
 | [0231-power-of-two](https://github.com/vasu549/leetcode_problems/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/vasu549/leetcode_problems/tree/master/0319-bulb-switcher) |
+| [0412-fizz-buzz](https://github.com/vasu549/leetcode_problems/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/vasu549/leetcode_problems/tree/master/0509-fibonacci-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/vasu549/leetcode_problems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/vasu549/leetcode_problems/tree/master/3726-remove-zeros-in-decimal-representation) |
