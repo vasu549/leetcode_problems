@@ -13,6 +13,7 @@
 | [0383-ransom-note](https://github.com/vasu549/leetcode_problems/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/vasu549/leetcode_problems/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/vasu549/leetcode_problems/tree/master/0771-jewels-and-stones) |
+| [0844-backspace-string-compare](https://github.com/vasu549/leetcode_problems/tree/master/0844-backspace-string-compare) |
 | [1108-defanging-an-ip-address](https://github.com/vasu549/leetcode_problems/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/vasu549/leetcode_problems/tree/master/1768-merge-strings-alternately) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -80,6 +81,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/vasu549/leetcode_problems/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/vasu549/leetcode_problems/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vasu549/leetcode_problems/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -156,6 +158,7 @@
 | [0283-move-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/vasu549/leetcode_problems/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/vasu549/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
+| [0844-backspace-string-compare](https://github.com/vasu549/leetcode_problems/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/vasu549/leetcode_problems/tree/master/0876-middle-of-the-linked-list) |
 | [1089-duplicate-zeros](https://github.com/vasu549/leetcode_problems/tree/master/1089-duplicate-zeros) |
 | [1768-merge-strings-alternately](https://github.com/vasu549/leetcode_problems/tree/master/1768-merge-strings-alternately) |
@@ -207,6 +210,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/vasu549/leetcode_problems/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/vasu549/leetcode_problems/tree/master/0234-palindrome-linked-list) |
+| [0844-backspace-string-compare](https://github.com/vasu549/leetcode_problems/tree/master/0844-backspace-string-compare) |
 ## Binary Search
 |  |
 | ------- |
