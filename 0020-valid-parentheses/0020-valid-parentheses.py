@@ -10,10 +10,14 @@ class Solution:
                 if len(stack)==0:
                     return False
                 top = stack.pop()
-                if ch==')' and top =='(' or ch==']' and top =='[' or ch=='}' and top =='{':
-                    continue 
-                else:
+                if ch==')' and top !='(':
                     return False
+                if ch==']' and top !='[':
+                    return False
+                if ch=='}' and top !='{':
+                    return False
+                    # or ch==']' and top =='[' or ch=='}' and top =='{':
+                
         return len(stack)==0
 
     
