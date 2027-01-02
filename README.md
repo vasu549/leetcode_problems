@@ -11,6 +11,7 @@
 | [0125-valid-palindrome](https://github.com/vasu549/leetcode_problems/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/vasu549/leetcode_problems/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/vasu549/leetcode_problems/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/vasu549/leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/vasu549/leetcode_problems/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/vasu549/leetcode_problems/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/vasu549/leetcode_problems/tree/master/0771-jewels-and-stones) |
@@ -72,6 +73,7 @@
 | [0268-missing-number](https://github.com/vasu549/leetcode_problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/vasu549/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/vasu549/leetcode_problems/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/vasu549/leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/vasu549/leetcode_problems/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/vasu549/leetcode_problems/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/vasu549/leetcode_problems/tree/master/0771-jewels-and-stones) |
@@ -190,6 +192,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/vasu549/leetcode_problems/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/vasu549/leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3046-split-the-array](https://github.com/vasu549/leetcode_problems/tree/master/3046-split-the-array) |
 ## Heap (Priority Queue)
@@ -288,4 +291,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/vasu549/leetcode_problems/tree/master/0075-sort-colors) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/vasu549/leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
