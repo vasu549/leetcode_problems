@@ -53,6 +53,7 @@
 | [1089-duplicate-zeros](https://github.com/vasu549/leetcode_problems/tree/master/1089-duplicate-zeros) |
 | [1207-unique-number-of-occurrences](https://github.com/vasu549/leetcode_problems/tree/master/1207-unique-number-of-occurrences) |
 | [1470-shuffle-the-array](https://github.com/vasu549/leetcode_problems/tree/master/1470-shuffle-the-array) |
+| [1480-running-sum-of-1d-array](https://github.com/vasu549/leetcode_problems/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/vasu549/leetcode_problems/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -299,4 +300,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vasu549/leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/vasu549/leetcode_problems/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
