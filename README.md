@@ -18,6 +18,7 @@
 | [0844-backspace-string-compare](https://github.com/vasu549/leetcode_problems/tree/master/0844-backspace-string-compare) |
 | [1108-defanging-an-ip-address](https://github.com/vasu549/leetcode_problems/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/vasu549/leetcode_problems/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vasu549/leetcode_problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vasu549/leetcode_problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vasu549/leetcode_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -78,6 +79,7 @@
 | [0645-set-mismatch](https://github.com/vasu549/leetcode_problems/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/vasu549/leetcode_problems/tree/master/0771-jewels-and-stones) |
 | [1207-unique-number-of-occurrences](https://github.com/vasu549/leetcode_problems/tree/master/1207-unique-number-of-occurrences) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vasu549/leetcode_problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2103-rings-and-rods](https://github.com/vasu549/leetcode_problems/tree/master/2103-rings-and-rods) |
 | [2418-sort-the-people](https://github.com/vasu549/leetcode_problems/tree/master/2418-sort-the-people) |
