@@ -34,6 +34,7 @@
 | [0048-rotate-image](https://github.com/vasu549/leetcode_problems/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/vasu549/leetcode_problems/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/vasu549/leetcode_problems/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/vasu549/leetcode_problems/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/vasu549/leetcode_problems/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/0215-kth-largest-element-in-an-array) |
@@ -155,6 +156,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/vasu549/leetcode_problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vasu549/leetcode_problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/vasu549/leetcode_problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/vasu549/leetcode_problems/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/vasu549/leetcode_problems/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/vasu549/leetcode_problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vasu549/leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
@@ -172,6 +174,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/vasu549/leetcode_problems/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/vasu549/leetcode_problems/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/vasu549/leetcode_problems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vasu549/leetcode_problems/tree/master/0215-kth-largest-element-in-an-array) |
@@ -277,4 +280,12 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vasu549/leetcode_problems/tree/master/0020-valid-parentheses) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vasu549/leetcode_problems/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vasu549/leetcode_problems/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
